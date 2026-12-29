@@ -1,0 +1,23 @@
+:root {
+  --main-color: #2563eb;
+  --text-color: #1f2937;
+  --page-color: #f3f4f6;
+}
+body{
+    font: Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--page-color);
+    margin: 0;
+    
+}
+header{
+    background-color: var(--main-color);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+main{
+    max-width: 1000px;
+    padding: 10px;
+    margin-inline: auto;
+}
