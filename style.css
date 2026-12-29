@@ -4,7 +4,7 @@
   --page-color: #f3f4f6;
 }
 body{
-    font: Arial, sans-serif;
+    font-family: Arial, sans-serif;
     color: var(--text-color);
     background-color: var(--page-color);
     margin: 0;
@@ -20,4 +20,24 @@ main{
     max-width: 1000px;
     padding: 10px;
     margin-inline: auto;
+}
+.projects {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.project-card{
+    background-color: var(--page-color);
+    padding: 10px;
+    border-radius: 8px;
+}
+.tech{
+    font-size: 14px;
+    color: grey;
+}
+.project-card:hover{
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+footer{
+    text-align: center;
 }
